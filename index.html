@@ -1,171 +1,163 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NEXORA AI - Your intelligent AI assistant. Download the official Android app for free.">
-<meta name="theme-color" content="#080b18">
-<title>NEXORA AI | Official Website</title>
+<meta name="theme-color" content="#070b18">
+<meta name="description" content="NEXORA AI, created by Umair Khan. Discover the next generation of artificial intelligence.">
+<title>NEXORA AI | Umair Khan</title>
 
 <style>
-* { box-sizing:border-box; margin:0; padding:0; }
-body {
-  font-family:Arial,sans-serif;
-  background:#080b18;
-  color:white;
-  line-height:1.6;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#070b18;color:white;line-height:1.7
 }
-header {
-  padding:22px 8%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid #222942;
+header{
+padding:20px 7%;display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #202d48;
+position:sticky;top:0;background:#080d1df2;z-index:10
 }
-.logo {
-  font-size:25px;
-  font-weight:900;
-  letter-spacing:2px;
-  color:#66d9ff;
+.logo{font-size:25px;font-weight:900;color:#68d9ff;letter-spacing:2px}
+nav a{color:#cbd5eb;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{
+min-height:480px;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+padding:90px 20px;
+background:radial-gradient(ellipse at center,#193968,#070b18 72%)
 }
-nav a {
-  color:#c5cce0;
-  text-decoration:none;
-  margin-left:20px;
-  font-size:14px;
+.tag{color:#71dfff;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(45px,9vw,78px);letter-spacing:4px;
+margin:18px 0;text-shadow:0 0 30px #258aff}
+p{color:#b7c5df}
+.hero p{max-width:590px;margin-bottom:30px}
+.btn{
+display:inline-block;padding:14px 30px;border-radius:9px;
+background:linear-gradient(110deg,#087fff,#914dff);
+color:white;text-decoration:none;font-weight:bold;
+box-shadow:0 0 25px #347cff55
 }
-.hero {
-  text-align:center;
-  padding:100px 20px 85px;
-  background:radial-gradient(ellipse at center,#182c55 0%,#080b18 70%);
+section{padding:75px 8%;text-align:center}
+h2{font-size:32px;margin-bottom:15px}
+.sub{margin-bottom:35px}
+.founder{
+display:grid;grid-template-columns:1fr 1.2fr;
+gap:45px;align-items:center;text-align:left;
+max-width:950px;margin:auto
 }
-.tag {
-  color:#76ddff;
-  letter-spacing:4px;
-  font-size:12px;
+.photo{
+width:100%;max-width:360px;height:430px;
+object-fit:cover;object-position:center 20%;
+border-radius:18px;border:2px solid #315d91;
+box-shadow:0 0 35px #2779ff35
 }
-h1 {
-  font-size:clamp(43px,9vw,78px);
-  margin:18px 0;
-  letter-spacing:3px;
-  text-shadow:0 0 35px #247aff;
+.founder h2{color:#70d9ff;font-size:35px}
+.role{color:#7edfff;font-weight:bold;margin:8px 0 18px}
+.bio{color:#b7c5df}
+.features{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;margin-top:35px
 }
-.hero p {
-  color:#b8c5dc;
-  max-width:600px;
-  margin:0 auto 30px;
+.feature{
+background:#111a2e;border:1px solid #263c60;
+border-radius:14px;padding:25px
 }
-.btn {
-  display:inline-block;
-  background:linear-gradient(100deg,#167cff,#854bff);
-  color:white;
-  text-decoration:none;
-  padding:16px 35px;
-  border-radius:10px;
-  font-weight:bold;
-  box-shadow:0 0 25px #315bff66;
+.feature h3{color:#70d9ff;margin-bottom:10px}
+.feature p{font-size:14px}
+.download{background:#101a30}
+.download .btn{margin-top:20px}
+footer{
+border-top:1px solid #24304a;text-align:center;
+padding:30px 15px;color:#8999b5;font-size:13px
 }
-.btn:hover { opacity:.85; }
-section {
-  padding:65px 8%;
-  text-align:center;
-}
-h2 {
-  font-size:32px;
-  margin-bottom:18px;
-}
-.sub { color:#9caac4; margin-bottom:35px; }
-.features {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-  gap:20px;
-}
-.feature {
-  background:#11182b;
-  border:1px solid #27395e;
-  border-radius:15px;
-  padding:28px 20px;
-}
-.feature h3 { color:#72d9ff; margin-bottom:10px; }
-.feature p { color:#aebbd1; font-size:14px; }
-.download { background:#10172a; }
-footer {
-  padding:30px 15px;
-  text-align:center;
-  color:#8592ab;
-  border-top:1px solid #202b42;
-  font-size:13px;
-}
-@media(max-width:600px) {
-  header { padding:18px 5%; }
-  nav a { margin-left:9px; font-size:12px; }
-  section { padding:50px 6%; }
+@media(max-width:650px){
+header{padding:16px 5%}
+nav a{margin-left:9px;font-size:12px}
+.founder{grid-template-columns:1fr;text-align:center}
+.photo{height:390px;margin:auto;max-width:300px}
+section{padding:55px 6%}
 }
 </style>
 </head>
 
 <body>
 <header>
-  <div class="logo">NEXORA AI</div>
-  <nav>
-    <a href="#features">Features</a>
-    <a href="#download">Download</a>
-  </nav>
+<div class="logo">NEXORA AI</div>
+<nav>
+<a href="#about">Founder</a>
+<a href="#features">Features</a>
+<a href="#download">Download</a>
+</nav>
 </header>
 
 <main>
 <div class="hero">
-  <div class="tag">THE NEXT GENERATION AI</div>
-  <h1>NEXORA AI</h1>
-  <p>
-    Think smarter. Explore further.
-    Meet your intelligent AI assistant,
-    designed to help you every day.
-  </p>
-  <a class="btn" href="#download">EXPLORE NEXORA</a>
+<div class="tag">THE NEXT GENERATION OF AI</div>
+<h1>NEXORA AI</h1>
+<p>
+Think smarter. Explore further.
+Meet your intelligent AI assistant,
+designed to make technology more useful.
+</p>
+<a class="btn" href="#download">EXPLORE NEXORA</a>
 </div>
 
-<section id="features">
-  <h2>Powerful AI Experience</h2>
-  <p class="sub">Discover the features available in NEXORA AI.</p>
+<section id="about">
+<div class="founder">
+<img class="photo" src="umair.jpg" alt="Umair Khan - Founder of NEXORA AI">
+<div>
+<div class="tag">MEET THE CREATOR</div>
+<h2>Umair Khan</h2>
+<div class="role">Founder & Creator of NEXORA AI</div>
+<p class="bio">
+My name is Umair Khan, and I am the founder and creator of NEXORA AI.
+I am passionate about technology, software development, and artificial intelligence.
+My vision is to build intelligent AI solutions that make technology more useful
+and accessible for everyone. NEXORA AI is my step towards that vision.
+</p>
+</div>
+</div>
+</section>
 
-  <div class="features">
-    <div class="feature">
-      <h3>AI Chat</h3>
-      <p>Interact with your AI assistant through chat.</p>
-    </div>
-    <div class="feature">
-      <h3>Voice Features</h3>
-      <p>Explore voice interaction capabilities.</p>
-    </div>
-    <div class="feature">
-      <h3>Smart Interface</h3>
-      <p>A modern and futuristic AI dashboard.</p>
-    </div>
-    <div class="feature">
-      <h3>Android App</h3>
-      <p>Access NEXORA on your Android device.</p>
-    </div>
-  </div>
+<section id="features">
+<h2>Powerful AI Experience</h2>
+<p class="sub">Discover NEXORA AI.</p>
+<div class="features">
+<div class="feature">
+<h3>AI Chat</h3>
+<p>Interact with your AI assistant through chat.</p>
+</div>
+<div class="feature">
+<h3>Voice Features</h3>
+<p>Explore voice interaction capabilities.</p>
+</div>
+<div class="feature">
+<h3>Smart Interface</h3>
+<p>A modern and futuristic AI dashboard.</p>
+</div>
+<div class="feature">
+<h3>Android App</h3>
+<p>Experience NEXORA on your Android device.</p>
+</div>
+</div>
 </section>
 
 <section class="download" id="download">
-  <h2>Get NEXORA AI</h2>
-  <p class="sub">Download the official Android release.</p>
-  <a class="btn"
-  href="https://github.com/umairkhan1020-gif/Nexora-AI-umair-khan/releases/download/v1.0.0/Nexora.AI">
-  DOWNLOAD FOR ANDROID
-  </a>
-  <p style="margin-top:20px;color:#8796b2;font-size:13px">
-    Version 1.0.0 · Free Download · Android
-  </p>
+<h2>Download NEXORA AI</h2>
+<p>Get the official Android application for free.</p>
+<a class="btn" href="https://github.com/umairkhan1020-gif/Nexora-AI-umair-khan/releases/download/v1.0.0/Nexora.AI">
+DOWNLOAD APK
+</a>
+<p style="margin-top:18px;font-size:13px">
+Version 1.0.0 · Free Android Download
+</p>
 </section>
 </main>
 
 <footer>
-  © 2026 NEXORA AI. All rights reserved.
-  <p>Created with innovation.</p>
+© 2026 NEXORA AI · Created by Umair Khan
 </footer>
 </body>
-  </html>
-  
+</html>
